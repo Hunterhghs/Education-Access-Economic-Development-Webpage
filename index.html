@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education Access & Economic Development | Development Economics</title>
+    <meta name="description" content="An in-depth exploration of how education access drives economic development, examining human capital theory, empirical evidence, policy implications, and global case studies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <svg class="nav-logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="22" width="28" height="3" rx="1.5" fill="currentColor" opacity="0.9"/>
+                    <rect x="5" y="10" width="4" height="12" rx="1" fill="currentColor" opacity="0.7"/>
+                    <rect x="11" y="6" width="4" height="16" rx="1" fill="currentColor" opacity="0.8"/>
+                    <rect x="17" y="8" width="4" height="14" rx="1" fill="currentColor" opacity="0.75"/>
+                    <rect x="23" y="3" width="4" height="19" rx="1" fill="currentColor" opacity="0.9"/>
+                    <path d="M7 9 L13 5 L19 7 L25 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.5"/>
+                </svg>
+                <span>EA&ED</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#framework" class="nav-link">Framework</a>
+                <a href="#evidence" class="nav-link">Evidence</a>
+                <a href="#barriers" class="nav-link">Barriers</a>
+                <a href="#policy" class="nav-link">Policy</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Development Economics Research</div>
+            <h1 class="hero-title">Education Access &<br><span class="hero-title-accent">Economic Development</span></h1>
+            <p class="hero-subtitle">Examining the causal pathways through which education access shapes productive capacity, institutional quality, and long-run growth trajectories in developing economies.</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="244">0</span><span class="hero-stat-suffix">M</span>
+                    <span class="hero-stat-label">Children out of school globally</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="10">0</span><span class="hero-stat-suffix">%</span>
+                    <span class="hero-stat-label">Return per year of schooling</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="171">0</span><span class="hero-stat-suffix">M</span>
+                    <span class="hero-stat-label">Could escape poverty via basic skills</span>
+                </div>
+            </div>
+            <a href="#framework" class="hero-cta">Explore the Research <span class="cta-arrow">→</span></a>
+        </div>
+    </section>
+
+    <!-- Framework Section -->
+    <section class="section section-light" id="framework">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Theoretical Foundations</span>
+                <h2 class="section-title">The Human Capital Framework</h2>
+                <p class="section-description">Education is the cornerstone of human capital accumulation. The economic literature — from Schultz (1961) and Becker (1964) to Romer (1990) and Lucas (1988) — establishes education as a primary engine of economic growth, operating through multiple reinforcing channels.</p>
+            </div>
+
+            <div class="framework-grid">
+                <div class="framework-card" data-aos="fade-up">
+                    <div class="framework-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M10 40c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M30 14l4-4m0 0l4 4m-4-4v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/></svg>
+                    </div>
+                    <h3 class="framework-card-title">Productivity Channel</h3>
+                    <p class="framework-card-text">Education increases worker productivity through cognitive skill formation, technical knowledge, and improved capacity for learning-by-doing. Mincer earnings regressions consistently show 8–13% returns per additional year of schooling in developing countries.</p>
+                    <div class="framework-card-ref">Mincer (1974); Psacharopoulos & Patrinos (2018)</div>
+                </div>
+
+                <div class="framework-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="framework-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M16 28l4-8 4 4 4-12 4 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 class="framework-card-title">Innovation Channel</h3>
+                    <p class="framework-card-text">Higher education fosters research capacity and technology adoption — the twin drivers of total factor productivity (TFP) growth. Endogenous growth models (Romer, 1990) place human capital at the center of idea production and technological progress.</p>
+                    <div class="framework-card-ref">Romer (1990); Nelson & Phelps (1966)</div>
+                </div>
+
+                <div class="framework-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="framework-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="14" height="14" rx="3" stroke="currentColor" stroke-width="2.5"/><rect x="28" y="6" width="14" height="14" rx="3" stroke="currentColor" stroke-width="2.5"/><rect x="6" y="28" width="14" height="14" rx="3" stroke="currentColor" stroke-width="2.5"/><rect x="28" y="28" width="14" height="14" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M20 13h8M13 20v8M35 20v8M20 35h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg>
+                    </div>
+                    <h3 class="framework-card-title">Institutional Channel</h3>
+                    <p class="framework-card-text">Educated populations demand better governance, strengthen democratic participation, and reduce corruption — all of which improve the institutional environment for investment and growth. Glaeser et al. (2004) find education predicts institutional quality.</p>
+                    <div class="framework-card-ref">Glaeser et al. (2004); Acemoglu et al. (2005)</div>
+                </div>
+
+                <div class="framework-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="framework-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 6v36M6 24h36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/><circle cx="24" cy="14" r="4" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="28" r="4" stroke="currentColor" stroke-width="2.5"/><circle cx="34" cy="28" r="4" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/><path d="M24 18v4M18 26l-2 0M30 26l2 0M24 34v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg>
+                    </div>
+                    <h3 class="framework-card-title">Demographic Channel</h3>
+                    <p class="framework-card-text">Female education is the single most powerful predictor of fertility reduction. The resulting demographic transition — lower dependency ratios and higher savings — creates the conditions for a demographic dividend that amplifies growth.</p>
+                    <div class="framework-card-ref">Bloom et al. (2003); Schultz (2002)</div>
+                </div>
+            </div>
+
+            <!-- Growth Model Visualization -->
+            <div class="model-box">
+                <h3 class="model-box-title">Augmented Solow Growth Model</h3>
+                <p class="model-box-subtitle">Mankiw, Romer & Weil (1992) extended the Solow model to include human capital, dramatically improving its ability to explain cross-country income differences.</p>
+                <div class="equation-display">
+                    <div class="equation">Y = K<sup>α</sup> · H<sup>β</sup> · (AL)<sup>1−α−β</sup></div>
+                </div>
+                <div class="equation-legend">
+                    <span><strong>Y</strong> = Output</span>
+                    <span><strong>K</strong> = Physical Capital</span>
+                    <span><strong>H</strong> = Human Capital</span>
+                    <span><strong>A</strong> = Technology</span>
+                    <span><strong>L</strong> = Labor</span>
+                    <span><strong>α, β</strong> = Output Elasticities</span>
+                </div>
+                <p class="model-box-note">Adding human capital to the growth regression increases explained variance of cross-country income differences from ~60% to ~80%, confirming education's central role in the growth process.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evidence Section -->
+    <section class="section section-dark" id="evidence">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Empirical Analysis</span>
+                <h2 class="section-title">Returns to Education: The Evidence</h2>
+                <p class="section-description">Decades of micro-econometric research have quantified the returns to education. The evidence is robust: education consistently generates large private and social returns, with the highest returns observed at the primary level in low-income economies.</p>
+            </div>
+
+            <!-- Returns Chart -->
+            <div class="chart-panel">
+                <h3 class="chart-title">Private Returns to Schooling by Region & Level</h3>
+                <p class="chart-subtitle">Average annual percentage return per year of schooling (Psacharopoulos & Patrinos, 2018)</p>
+                <div class="bar-chart" id="returnsChart">
+                    <div class="bar-group" data-aos="fade-right">
+                        <div class="bar-label">Sub-Saharan Africa</div>
+                        <div class="bar-wrapper">
+                            <div class="bar bar-primary" data-width="37" data-value="12.8">
+                                <span class="bar-value">12.8%</span>
+                            </div>
+                            <div class="bar bar-secondary" data-width="30" data-value="10.5">
+                                <span class="bar-value">10.5%</span>
+                            </div>
+                            <div class="bar bar-tertiary" data-width="32" data-value="11.2">
+                                <span class="bar-value">11.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-group" data-aos="fade-right" data-aos-delay="100">
+                        <div class="bar-label">South Asia</div>
+                        <div class="bar-wrapper">
+                            <div class="bar bar-primary" data-width="28" data-value="9.8">
+                                <span class="bar-value">9.8%</span>
+                            </div>
+                            <div class="bar bar-secondary" data-width="21" data-value="7.2">
+                                <span class="bar-value">7.2%</span>
+                            </div>
+                            <div class="bar bar-tertiary" data-width="31" data-value="10.8">
+                                <span class="bar-value">10.8%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-group" data-aos="fade-right" data-aos-delay="200">
+                        <div class="bar-label">East Asia & Pacific</div>
+                        <div class="bar-wrapper">
+                            <div class="bar bar-primary" data-width="33" data-value="11.4">
+                                <span class="bar-value">11.4%</span>
+                            </div>
+                            <div class="bar bar-secondary" data-width="18" data-value="6.3">
+                                <span class="bar-value">6.3%</span>
+                            </div>
+                            <div class="bar bar-tertiary" data-width="42" data-value="14.8">
+                                <span class="bar-value">14.8%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-group" data-aos="fade-right" data-aos-delay="300">
+                        <div class="bar-label">Latin America</div>
+                        <div class="bar-wrapper">
+                            <div class="bar bar-primary" data-width="27" data-value="9.5">
+                                <span class="bar-value">9.5%</span>
+                            </div>
+                            <div class="bar bar-secondary" data-width="17" data-value="5.8">
+                                <span class="bar-value">5.8%</span>
+                            </div>
+                            <div class="bar bar-tertiary" data-width="35" data-value="12.1">
+                                <span class="bar-value">12.1%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar-group" data-aos="fade-right" data-aos-delay="400">
+                        <div class="bar-label">OECD / High Income</div>
+                        <div class="bar-wrapper">
+                            <div class="bar bar-primary" data-width="22" data-value="7.6">
+                                <span class="bar-value">7.6%</span>
+                            </div>
+                            <div class="bar bar-secondary" data-width="19" data-value="6.5">
+                                <span class="bar-value">6.5%</span>
+                            </div>
+                            <div class="bar bar-tertiary" data-width="30" data-value="10.3">
+                                <span class="bar-value">10.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-legend">
+                    <span class="legend-item"><span class="legend-dot legend-primary"></span>Primary</span>
+                    <span class="legend-item"><span class="legend-dot legend-secondary"></span>Secondary</span>
+                    <span class="legend-item"><span class="legend-dot legend-tertiary"></span>Tertiary</span>
+                </div>
+            </div>
+
+            <!-- Key Findings Grid -->
+            <div class="findings-grid">
+                <div class="finding-card" data-aos="fade-up">
+                    <div class="finding-number">01</div>
+                    <h4 class="finding-title">The Learning Crisis</h4>
+                    <p class="finding-text">While enrollment has expanded dramatically — global primary net enrollment reached 90% by 2019 — learning outcomes remain alarmingly poor. The World Bank's "learning poverty" measure shows 53% of children in low- and middle-income countries cannot read a simple text by age 10.</p>
+                </div>
+                <div class="finding-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="finding-number">02</div>
+                    <h4 class="finding-title">Gender Gaps & Returns</h4>
+                    <p class="finding-text">Returns to female education are consistently higher than for males, particularly at the secondary level. Each additional year of schooling for girls reduces child mortality by 5–10% and increases future earnings by 10–20%. Closing gender gaps could add $12 trillion to global GDP.</p>
+                </div>
+                <div class="finding-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="finding-number">03</div>
+                    <h4 class="finding-title">Quality vs. Quantity</h4>
+                    <p class="finding-text">Hanushek & Woessmann (2012) demonstrate that cognitive skills — not years of schooling — drive growth. A one-standard-deviation increase in test scores is associated with a 2 percentage point increase in annual GDP growth. School quality matters more than enrollment alone.</p>
+                </div>
+                <div class="finding-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="finding-number">04</div>
+                    <h4 class="finding-title">Intergenerational Effects</h4>
+                    <p class="finding-text">Parental education — especially maternal — is the strongest predictor of children's educational outcomes. This intergenerational transmission creates persistent inequality traps where low-education families remain locked in poverty across generations, requiring targeted interventions to break the cycle.</p>
+                </div>
+            </div>
+
+            <!-- Comparative Table -->
+            <div class="data-table-wrapper" data-aos="fade-up">
+                <h3 class="chart-title">Education & Development Indicators: Selected Countries</h3>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Country</th>
+                                <th>Mean Years of Schooling</th>
+                                <th>Expected Years</th>
+                                <th>Learning-Adjusted Years</th>
+                                <th>HCI Score</th>
+                                <th>GDP per Capita (PPP)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>South Korea</strong></td>
+                                <td>12.2</td>
+                                <td>16.5</td>
+                                <td>13.0</td>
+                                <td>0.80</td>
+                                <td>$46,918</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vietnam</strong></td>
+                                <td>8.2</td>
+                                <td>12.7</td>
+                                <td>10.2</td>
+                                <td>0.69</td>
+                                <td>$10,755</td>
+                            </tr>
+                            <tr>
+                                <td><strong>India</strong></td>
+                                <td>6.5</td>
+                                <td>11.9</td>
+                                <td>7.2</td>
+                                <td>0.49</td>
+                                <td>$7,333</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kenya</strong></td>
+                                <td>6.6</td>
+                                <td>11.1</td>
+                                <td>7.8</td>
+                                <td>0.55</td>
+                                <td>$5,274</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nigeria</strong></td>
+                                <td>6.7</td>
+                                <td>10.0</td>
+                                <td>5.2</td>
+                                <td>0.36</td>
+                                <td>$5,135</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Chad</strong></td>
+                                <td>2.5</td>
+                                <td>7.3</td>
+                                <td>3.5</td>
+                                <td>0.30</td>
+                                <td>$1,556</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-source">Source: UNDP Human Development Report (2023), World Bank Human Capital Index (2020), IMF WEO (2023)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barriers Section -->
+    <section class="section section-light" id="barriers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Structural Constraints</span>
+                <h2 class="section-title">Barriers to Education Access</h2>
+                <p class="section-description">Despite decades of progress, persistent structural, economic, and social barriers continue to prevent hundreds of millions of children and adults from accessing quality education — reinforcing cycles of poverty and underdevelopment.</p>
+            </div>
+
+            <!-- Barriers Infographic -->
+            <div class="barriers-layout">
+                <div class="barrier-column">
+                    <div class="barrier-item" data-aos="fade-right">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><path d="M20 4l14 8v16l-14 8L6 28V12l14-8z" stroke="currentColor" stroke-width="2"/><path d="M20 4v16m0 0l14-8m-14 8L6 12" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.7"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Supply-Side Constraints</h4>
+                            <p>Insufficient schools, underqualified teachers, overcrowded classrooms, and lack of teaching materials. In Sub-Saharan Africa, the teacher shortage is estimated at 15 million by 2030. Rural areas face acute infrastructure deficits — many children walk over 5 km to reach the nearest school.</p>
+                        </div>
+                    </div>
+
+                    <div class="barrier-item" data-aos="fade-right" data-aos-delay="100">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2"/><path d="M14 22c0 0 2.5 4 6 4s6-4 6-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" transform="rotate(180,20,22)"/><circle cx="15" cy="16" r="1.5" fill="currentColor"/><circle cx="25" cy="16" r="1.5" fill="currentColor"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Demand-Side Constraints</h4>
+                            <p>Poverty forces families into child labor tradeoffs — the opportunity cost of schooling can exceed 20% of household income. Cultural norms, early marriage, and low parental education reduce perceived returns to education, particularly for girls in conservative settings.</p>
+                        </div>
+                    </div>
+
+                    <div class="barrier-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="14" width="28" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M14 14V10a6 6 0 0 1 12 0v4" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="24" r="2" fill="currentColor"/><path d="M20 26v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Conflict & Fragility</h4>
+                            <p>Armed conflict destroys infrastructure, displaces populations, and diverts fiscal resources. Over 40% of the world's out-of-school children live in conflict-affected states. The UNHCR estimates only 34% of refugee adolescents access secondary education.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="barrier-column">
+                    <div class="barrier-item" data-aos="fade-left">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><path d="M12 30V18l8-10 8 10v12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="17" y="24" width="6" height="6" stroke="currentColor" stroke-width="2"/><path d="M8 18h24" stroke="currentColor" stroke-width="1.5" opacity="0.4"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Fiscal Constraints</h4>
+                            <p>Many low-income countries spend less than 3% of GDP on education, well below the recommended 4–6%. Debt-service obligations crowd out education spending — 46 low-income countries spend more on debt repayment than on education. COVID-19 further strained education budgets.</p>
+                        </div>
+                    </div>
+
+                    <div class="barrier-item" data-aos="fade-left" data-aos-delay="100">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="2"/><circle cx="26" cy="14" r="5" stroke="currentColor" stroke-width="2"/><path d="M6 32c0-4.418 3.582-8 8-8h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M26 24h0c4.418 0 8 3.582 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 32h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Inequality of Access</h4>
+                            <p>Education access is stratified by income, geography, gender, ethnicity, and disability. In many contexts, children from the poorest quintile are 5× less likely to complete primary school than the wealthiest. Urban-rural gaps persist even in middle-income countries.</p>
+                        </div>
+                    </div>
+
+                    <div class="barrier-item" data-aos="fade-left" data-aos-delay="200">
+                        <div class="barrier-icon-wrap">
+                            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 14h24" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><circle cx="20" cy="32" r="2" stroke="currentColor" stroke-width="2"/><path d="M20 26v4" stroke="currentColor" stroke-width="2"/><path d="M14 20h4m4 0h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/></svg>
+                        </div>
+                        <div class="barrier-content">
+                            <h4>Digital Divide</h4>
+                            <p>The pandemic exposed vast gaps in digital readiness. Only 6% of households in LDCs have internet access at home. EdTech solutions — while promising — risk deepening inequality unless coupled with infrastructure investment, teacher training, and offline alternatives.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Out-of-school Visualization -->
+            <div class="oos-panel" data-aos="fade-up">
+                <h3 class="chart-title">Out-of-School Children by Region (millions)</h3>
+                <p class="chart-subtitle">UNESCO Institute for Statistics, 2023</p>
+                <div class="oos-chart" id="oosChart">
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Sub-Saharan Africa</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="98" data-value="98">
+                                <span class="oos-value">98M</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Central & Southern Asia</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="85" data-value="85">
+                                <span class="oos-value">85M</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Eastern & SE Asia</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="22" data-value="22">
+                                <span class="oos-value">22M</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Northern Africa & W. Asia</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="16" data-value="16">
+                                <span class="oos-value">16M</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Latin America & Caribbean</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="12" data-value="12">
+                                <span class="oos-value">12M</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="oos-bar-group">
+                        <div class="oos-region">Europe & Northern America</div>
+                        <div class="oos-bar-track">
+                            <div class="oos-bar" data-width="6" data-value="6">
+                                <span class="oos-value">6M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Studies -->
+            <div class="section-header" style="margin-top: 4rem;">
+                <span class="section-label">Comparative Analysis</span>
+                <h2 class="section-title">Case Studies in Education-Led Growth</h2>
+            </div>
+
+            <div class="case-grid">
+                <div class="case-card" data-aos="fade-up">
+                    <div class="case-card-header">
+                        <div class="case-flag">🇰🇷</div>
+                        <div>
+                            <h4 class="case-card-title">South Korea</h4>
+                            <span class="case-card-period">1960–2000</span>
+                        </div>
+                    </div>
+                    <p class="case-card-text">Transformed from one of the poorest countries (GDP per capita $158 in 1960) to a high-income OECD member through massive education investment. Near-universal literacy achieved by 1970; tertiary enrollment rose from 5% to 68%. Education spending averaged 4.5% of GDP over four decades.</p>
+                    <div class="case-card-stats">
+                        <div class="case-stat">
+                            <span class="case-stat-value">300×</span>
+                            <span class="case-stat-label">GDP per capita growth</span>
+                        </div>
+                        <div class="case-stat">
+                            <span class="case-stat-value">12.2</span>
+                            <span class="case-stat-label">Mean years of schooling</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="case-card-header">
+                        <div class="case-flag">🇧🇷</div>
+                        <div>
+                            <h4 class="case-card-title">Brazil — Bolsa Família</h4>
+                            <span class="case-card-period">2003–present</span>
+                        </div>
+                    </div>
+                    <p class="case-card-text">Conditional cash transfer (CCT) program tied benefits to school attendance and health checks. Reached 14 million families (25% of population). School enrollment among poorest quintile increased by 5.5 percentage points; dropout rates fell by 63% among beneficiaries.</p>
+                    <div class="case-card-stats">
+                        <div class="case-stat">
+                            <span class="case-stat-value">5.5pp</span>
+                            <span class="case-stat-label">Enrollment increase</span>
+                        </div>
+                        <div class="case-stat">
+                            <span class="case-stat-value">63%</span>
+                            <span class="case-stat-label">Dropout reduction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="case-card-header">
+                        <div class="case-flag">🇷🇼</div>
+                        <div>
+                            <h4 class="case-card-title">Rwanda</h4>
+                            <span class="case-card-period">2000–2020</span>
+                        </div>
+                    </div>
+                    <p class="case-card-text">Post-genocide reconstruction prioritized education as a pillar of national development. Fee-free basic education (2003) raised primary enrollment from 73% to 98%. Invested heavily in ICT-integrated learning and English-medium instruction. GDP growth averaged 7.5% annually.</p>
+                    <div class="case-card-stats">
+                        <div class="case-stat">
+                            <span class="case-stat-value">98%</span>
+                            <span class="case-stat-label">Primary enrollment</span>
+                        </div>
+                        <div class="case-stat">
+                            <span class="case-stat-value">7.5%</span>
+                            <span class="case-stat-label">Avg. annual GDP growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policy Section -->
+    <section class="section section-accent" id="policy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Policy Prescriptions</span>
+                <h2 class="section-title">Effective Policy Interventions</h2>
+                <p class="section-description">The literature identifies high-return, evidence-backed interventions that maximize the impact of education spending on both access and learning outcomes. Cost-effectiveness analysis reveals dramatic variation across approaches.</p>
+            </div>
+
+            <!-- Policy Cards -->
+            <div class="policy-grid">
+                <div class="policy-card" data-aos="fade-up">
+                    <div class="policy-card-rank">High Impact</div>
+                    <h4 class="policy-card-title">Conditional Cash Transfers</h4>
+                    <p class="policy-card-text">CCTs like Mexico's Progresa/Oportunidades and Brazil's Bolsa Família reduce dropout by 30–60% among targeted populations. They address demand-side constraints by offsetting the opportunity cost of schooling for poor families.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Strong RCT Evidence</span>
+                        <span class="evidence-tag">Scalable</span>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="75">
+                    <div class="policy-card-rank">High Impact</div>
+                    <h4 class="policy-card-title">Early Childhood Development (ECD)</h4>
+                    <p class="policy-card-text">Investment in ECD yields the highest returns of any education intervention — $7–16 for every $1 spent. The Perry Preschool and Jamaica studies show persistent gains in earnings, health, and reduced criminal behavior decades later.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Highest ROI</span>
+                        <span class="evidence-tag">Long-term RCTs</span>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="policy-card-rank">High Impact</div>
+                    <h4 class="policy-card-title">Teacher Quality Investments</h4>
+                    <p class="policy-card-text">Structured pedagogy programs — combining scripted lesson plans, teacher training, and coaching — improve learning by 0.23 SD on average. Chetty et al. (2014) show that a high-value-added teacher increases students' lifetime earnings by $250,000 per classroom.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Cost-Effective</span>
+                        <span class="evidence-tag">System-Level Impact</span>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="225">
+                    <div class="policy-card-rank">Medium Impact</div>
+                    <h4 class="policy-card-title">Technology-Assisted Learning</h4>
+                    <p class="policy-card-text">Computer-assisted instruction tailored to student level (e.g., Mindspark in India) produces significant learning gains of 0.37 SD. Effectiveness depends critically on pedagogical design and integration with existing instruction rather than mere device provision.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Context-Dependent</span>
+                        <span class="evidence-tag">Emerging Evidence</span>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="policy-card-rank">Medium Impact</div>
+                    <h4 class="policy-card-title">School Feeding Programs</h4>
+                    <p class="policy-card-text">Provision of free school meals increases enrollment by 9% and reduces absenteeism by 8% in low-income settings. Cognitive benefits are significant — malnourished children score 7–12% lower on standardized tests. Cost per child: approximately $50/year.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Multi-Sector Benefits</span>
+                        <span class="evidence-tag">Proven at Scale</span>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="375">
+                    <div class="policy-card-rank">Systemic</div>
+                    <h4 class="policy-card-title">Financing Reform & Accountability</h4>
+                    <p class="policy-card-text">Equitable resource allocation formulas, results-based financing, and community monitoring mechanisms improve both efficiency and equity. Countries that adopted learning-outcome tracking systems (e.g., ASER in India) saw faster improvements in foundational skills.</p>
+                    <div class="policy-card-evidence">
+                        <span class="evidence-tag">Governance Reform</span>
+                        <span class="evidence-tag">Data-Driven</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Investment Framework -->
+            <div class="investment-panel" data-aos="fade-up">
+                <h3 class="chart-title">The Investment Case: Education Financing Gap</h3>
+                <div class="investment-grid">
+                    <div class="investment-item">
+                        <div class="investment-amount">$97B</div>
+                        <div class="investment-label">Current annual spending on education in LICs & LMICs</div>
+                    </div>
+                    <div class="investment-arrow">
+                        <svg viewBox="0 0 60 24" fill="none"><path d="M2 12h50m0 0l-8-8m8 8l-8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="investment-item">
+                        <div class="investment-amount">$340B</div>
+                        <div class="investment-label">Annual spending needed to achieve SDG 4 by 2030</div>
+                    </div>
+                    <div class="investment-arrow">
+                        <svg viewBox="0 0 60 24" fill="none"><path d="M2 12h50m0 0l-8-8m8 8l-8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="investment-item investment-gap">
+                        <div class="investment-amount">$243B</div>
+                        <div class="investment-label">Annual financing gap — requiring domestic mobilization + international aid</div>
+                    </div>
+                </div>
+                <p class="table-source">Source: UNESCO Global Education Monitoring Report (2023); Education Commission (2022)</p>
+            </div>
+
+            <!-- SDG 4 Targets -->
+            <div class="sdg-panel" data-aos="fade-up">
+                <div class="sdg-header">
+                    <div class="sdg-badge">SDG 4</div>
+                    <div>
+                        <h3 class="sdg-title">Quality Education — 2030 Targets</h3>
+                        <p class="sdg-subtitle">Progress toward universal education remains uneven. Current trajectories suggest most targets will not be met by 2030.</p>
+                    </div>
+                </div>
+                <div class="sdg-targets">
+                    <div class="sdg-target">
+                        <div class="sdg-target-id">4.1</div>
+                        <div class="sdg-target-text">Universal primary & secondary completion with relevant learning outcomes</div>
+                        <div class="sdg-target-status status-behind">Off Track</div>
+                    </div>
+                    <div class="sdg-target">
+                        <div class="sdg-target-id">4.2</div>
+                        <div class="sdg-target-text">Universal access to quality early childhood development & pre-primary education</div>
+                        <div class="sdg-target-status status-behind">Off Track</div>
+                    </div>
+                    <div class="sdg-target">
+                        <div class="sdg-target-id">4.3</div>
+                        <div class="sdg-target-text">Equal access to affordable technical, vocational, and tertiary education</div>
+                        <div class="sdg-target-status status-partial">Limited Progress</div>
+                    </div>
+                    <div class="sdg-target">
+                        <div class="sdg-target-id">4.5</div>
+                        <div class="sdg-target-text">Eliminate gender & wealth disparities in education access</div>
+                        <div class="sdg-target-status status-partial">Limited Progress</div>
+                    </div>
+                    <div class="sdg-target">
+                        <div class="sdg-target-id">4.6</div>
+                        <div class="sdg-target-text">Universal youth and adult literacy and numeracy</div>
+                        <div class="sdg-target-status status-behind">Off Track</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Section -->
+    <section class="section section-dark" id="references">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Bibliography</span>
+                <h2 class="section-title">Selected References</h2>
+            </div>
+            <div class="references-grid">
+                <div class="reference-item">Acemoglu, D., Johnson, S., & Robinson, J. A. (2005). Institutions as a fundamental cause of long-run growth. <em>Handbook of Economic Growth</em>, 1, 385–472.</div>
+                <div class="reference-item">Becker, G. S. (1964). <em>Human Capital: A Theoretical and Empirical Analysis</em>. Columbia University Press.</div>
+                <div class="reference-item">Bloom, D. E., Canning, D., & Sevilla, J. (2003). <em>The Demographic Dividend: A New Perspective on the Economic Consequences of Population Change</em>. RAND Corporation.</div>
+                <div class="reference-item">Chetty, R., Friedman, J. N., & Rockoff, J. E. (2014). Measuring the impacts of teachers. <em>American Economic Review</em>, 104(9), 2633–2679.</div>
+                <div class="reference-item">Glaeser, E. L., La Porta, R., Lopez-de-Silanes, F., & Shleifer, A. (2004). Do institutions cause growth? <em>Journal of Economic Growth</em>, 9(3), 271–303.</div>
+                <div class="reference-item">Hanushek, E. A., & Woessmann, L. (2012). Do better schools lead to more growth? Cognitive skills, economic outcomes, and causation. <em>Journal of Economic Growth</em>, 17(4), 267–321.</div>
+                <div class="reference-item">Lucas, R. E. (1988). On the mechanics of economic development. <em>Journal of Monetary Economics</em>, 22(1), 3–42.</div>
+                <div class="reference-item">Mankiw, N. G., Romer, D., & Weil, D. N. (1992). A contribution to the empirics of economic growth. <em>Quarterly Journal of Economics</em>, 107(2), 407–437.</div>
+                <div class="reference-item">Mincer, J. (1974). <em>Schooling, Experience, and Earnings</em>. Columbia University Press.</div>
+                <div class="reference-item">Nelson, R. R., & Phelps, E. S. (1966). Investment in humans, technological diffusion, and economic growth. <em>American Economic Review</em>, 56(1/2), 69–75.</div>
+                <div class="reference-item">Psacharopoulos, G., & Patrinos, H. A. (2018). Returns to investment in education: A decennial review of the global literature. <em>Education Economics</em>, 26(5), 445–458.</div>
+                <div class="reference-item">Romer, P. M. (1990). Endogenous technological change. <em>Journal of Political Economy</em>, 98(5), S71–S102.</div>
+                <div class="reference-item">Schultz, T. W. (1961). Investment in human capital. <em>American Economic Review</em>, 51(1), 1–17.</div>
+                <div class="reference-item">World Bank. (2020). <em>The Human Capital Index 2020 Update</em>. World Bank Publications.</div>
+                <div class="reference-item">UNESCO. (2023). <em>Global Education Monitoring Report: Technology in Education</em>. UNESCO Publishing.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <svg class="footer-logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="22" width="28" height="3" rx="1.5" fill="currentColor" opacity="0.9"/>
+                        <rect x="5" y="10" width="4" height="12" rx="1" fill="currentColor" opacity="0.7"/>
+                        <rect x="11" y="6" width="4" height="16" rx="1" fill="currentColor" opacity="0.8"/>
+                        <rect x="17" y="8" width="4" height="14" rx="1" fill="currentColor" opacity="0.75"/>
+                        <rect x="23" y="3" width="4" height="19" rx="1" fill="currentColor" opacity="0.9"/>
+                    </svg>
+                    <p class="footer-text">An educational resource on the economics of education access and its role in sustainable development. Content informed by peer-reviewed literature and multilateral institution reports.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Sections</h4>
+                    <a href="#framework">Framework</a>
+                    <a href="#evidence">Evidence</a>
+                    <a href="#barriers">Barriers</a>
+                    <a href="#policy">Policy</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="https://www.worldbank.org/en/topic/education" target="_blank" rel="noopener">World Bank — Education</a>
+                    <a href="https://gem-report-2023.unesco.org/" target="_blank" rel="noopener">UNESCO GEM Report</a>
+                    <a href="https://www.education-inequalities.org/" target="_blank" rel="noopener">WIDE Database</a>
+                    <a href="https://datacatalog.worldbank.org/search/dataset/0038001" target="_blank" rel="noopener">Human Capital Index</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Education Access & Economic Development. For academic and educational use.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
